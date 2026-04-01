@@ -9,12 +9,29 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@apollo/client": "^4.1.6",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@googlemaps/markerclusterer": "^2.6.2",
+    "@googlemaps/react-wrapper": "^1.2.0",
+    "@mui/icons-material": "^7.3.9",
+    "@mui/material": "^5.18.0",
+    "@mui/x-data-grid": "^8.28.2",
+    "@uidotdev/usehooks": "^2.4.1",
+    "aes-js": "^3.1.2",
+    "axios": "^1.14.0",
+    "graphql": "^16.13.2",
+    "jwt-decode": "^4.0.0",
+    "moment": "^2.30.1",
     "next": "16.2.2",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "rxjs": "^7.8.2",
+    "subscriptions-transport-ws": "^0.11.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/google.maps": "^3.58.1",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
